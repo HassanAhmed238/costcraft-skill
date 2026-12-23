@@ -1,0 +1,18 @@
+{
+  "name": "costcraft-skill",
+  "displayName": "CostCraft by ESH",
+  "version": "1.0.0",
+  "description": "Deterministic financial forecasting (10 models), budgeting (8 methods), variance analysis, scenario simulation, tabular data validation, and construction Cost Control / EVM (BAC, CPI, SPI, 4 EAC formulas, VO/IPC cashflow, S-curves) with multi-currency support including EGP.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ESH",
+    "url": "https://github.com/HassanAhmed238"
+  },
+  "homepage": "https://github.com/HassanAhmed238/costcraft-skill",
+  "repository": "https://github.com/HassanAhmed238/costcraft-skill",
+  "suggestedPrompts": [
+    "Run a 12-month cashflow forecast comparing Linear Regression, Seasonal, and Run-Rate models in EGP",
+    "Compute Budget vs Actual variance analysis and rank the top cost overrun drivers",
+    "Calculate construction EVM metrics (CPI, SPI, EAC, VAC, TCPI) and VO/IPC cash exposure from this cost sheet"
+  ]
+}

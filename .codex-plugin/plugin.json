@@ -1,0 +1,25 @@
+{
+  "name": "costcraft-skill",
+  "version": "1.0.0",
+  "description": "CostCraft by ESH: deterministic financial forecasting (10 models), budgeting (8 methods), variance analysis, scenario simulation, spreadsheet validation, and construction Cost Control / EVM.",
+  "author": {
+    "name": "ESH",
+    "url": "https://github.com/HassanAhmed238"
+  },
+  "homepage": "https://github.com/HassanAhmed238/costcraft-skill",
+  "repository": "https://github.com/HassanAhmed238/costcraft-skill",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CostCraft by ESH",
+    "shortDescription": "FP&A forecasting, budgeting, variance & construction EVM",
+    "category": "Productivity",
+    "developerName": "ESH",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Run a 12-month cashflow forecast comparing Linear Regression, Seasonal, and Run-Rate models",
+      "Compute Budget vs Actual variance analysis and rank the top cost drivers",
+      "Calculate construction EVM metrics (CPI, SPI, EAC, VAC, TCPI) and VO/IPC cash exposure"
+    ]
+  }
+}

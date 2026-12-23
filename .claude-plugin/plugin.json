@@ -1,0 +1,24 @@
+{
+  "name": "costcraft-skill",
+  "version": "1.0.0",
+  "description": "CostCraft by ESH: deterministic financial forecasting (10 models), budgeting (8 methods), variance analysis, scenario simulation, spreadsheet validation, and construction Cost Control / EVM.",
+  "author": {
+    "name": "ESH",
+    "url": "https://github.com/HassanAhmed238"
+  },
+  "homepage": "https://github.com/HassanAhmed238/costcraft-skill",
+  "repository": "https://github.com/HassanAhmed238/costcraft-skill",
+  "license": "MIT",
+  "keywords": [
+    "cost-control",
+    "forecasting",
+    "budgeting",
+    "evm",
+    "earned-value",
+    "variance-analysis",
+    "cashflow",
+    "construction",
+    "fpa",
+    "agent-skill"
+  ]
+}
